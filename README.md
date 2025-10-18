@@ -27,5 +27,5 @@ Una aplicación moderna y receptiva para la gestión de pacientes construida con
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/tuusuario/pacientes-zustand.git](https://github.com/tuusuario/pacientes-zustand.git)
+   git clone [https://github.com/josefrlnc01/pacientes-zustand.git](https://github.com/josefrlnc01/pacientes-zustand.git)
    cd pacientes-zustand
